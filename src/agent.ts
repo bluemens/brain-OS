@@ -19,7 +19,7 @@ class BrainOSAgent {
   constructor() {
     this.vaultPath = cfg.vaultPath;
     this.inboxPath = path.join(this.vaultPath, 'inbox');
-    this.systemPath = path.join(this.vaultPath, 'system');
+    this.systemPath = path.join(this.vaultPath, 'system/prompts');
   }
 
   async start() {
